@@ -1,67 +1,33 @@
 <!doctype html>
-<html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
-    />
-    <title>Aetheria Horizon | Real RPG Engine</title>
-    <!-- Fonts & Icons -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=VT323&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-
-    <!-- PHASER.JS ENGINE CORE -->
-    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
-
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <!-- NAVBAR PORTFOLIO INTEGRATION -->
-    <nav class="navbar">
-      <div class="nav-brand">
-        <i class="fa-solid fa-gamepad brand-icon"></i>
-        <span>Ashman<strong>.Dev</strong></span>
-      </div>
-      <div class="game-status-bar">
-        <span
-          ><i class="fa-solid fa-bolt text-purple"></i> Engine: Phaser.js
-          v3.60</span
-        >
-        <span
-          ><i class="fa-solid fa-mobile-screen"></i> Controls: Hybrid
-          Input</span
-        >
-      </div>
-    </nav>
-
-    <!-- MAIN GAME WORKSPACE -->
-    <main class="game-wrapper">
-      <div class="game-container-outer">
-        <div class="window-header">
-          <div class="window-dots"><span></span><span></span><span></span></div>
-          <div class="window-title">Aetheria_Horizon_Stable.exe</div>
-        </div>
-
-        <!-- Tempat Game Phaser Di-render -->
-        <div id="phaser-game-canvas"></div>
-
-        <!-- LIVE GAMEPLAY CONSOLE LOG -->
-        <div class="game-console-footer">
-          <div class="console-tag">SYSTEM LOG:</div>
-          <div id="live-logger">
-            Engine siap! Gunakan WASD/Arrow di PC, atau sentuh layar di HP.
-          </div>
-        </div>
-      </div>
-    </main>
-
-    <script src="script.js"></script>
-  </body>
-</html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aetheria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+<header class="top">
+  <a class="back" href="https://4shman.github.io/New-Portofilio-/" data-i18n="back"></a>
+  <h1 data-i18n="name"></h1>
+  <div class="lang"><button data-l="en">EN</button><button data-l="id">ID</button></div>
+</header>
+<main>
+  <div class="stage">
+    <canvas id="c" width="768" height="512"></canvas>
+    <div class="hud"><span id="coins"></span><span id="clock"></span></div>
+    <p id="msg"></p>
+  </div>
+  <div class="pad" aria-hidden="true">
+    <div class="dpad"><button data-k="u">▲</button><button data-k="l">◀</button><button data-k="r">▶</button><button data-k="d">▼</button></div>
+    <button class="act" data-k="a" data-i18n="act"></button>
+  </div>
+  <p class="help muted" data-i18n="help"></p>
+</main>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body></html>

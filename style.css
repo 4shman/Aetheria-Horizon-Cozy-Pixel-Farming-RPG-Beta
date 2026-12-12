@@ -1,0 +1,15 @@
+.top h1{font-size:1.2rem}.top .lang{margin-left:auto}
+main{max-width:900px;margin:0 auto;padding:1.25rem}
+.stage{position:relative;border-radius:24px;overflow:hidden;background:#000}
+canvas{display:block;width:100%;height:auto}
+.hud{position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;pointer-events:none}
+.hud span{background:rgba(8,23,31,.75);color:#e6eff1;padding:.25rem .8rem;border-radius:999px;font-weight:600;font-size:.9rem}
+#msg{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(8,23,31,.85);color:#f4b24f;padding:.3rem 1rem;border-radius:999px;font-size:.9rem}
+#msg:empty{display:none}
+.help{margin-top:1rem;text-align:center;font-size:.9rem}
+.pad{display:none;justify-content:space-between;align-items:center;margin-top:1rem;user-select:none;-webkit-user-select:none}
+.dpad{display:grid;grid-template-areas:". u ." "l . r" ". d .";gap:6px}
+.dpad button,.act{width:58px;height:58px;border-radius:50%;background:var(--panel);border:1.5px solid var(--line);touch-action:none}
+.dpad [data-k=u]{grid-area:u}.dpad [data-k=l]{grid-area:l}.dpad [data-k=r]{grid-area:r}.dpad [data-k=d]{grid-area:d}
+.act{width:84px;height:84px;background:var(--accent);color:#2a1600;font-weight:700;border-color:var(--accent)}
+@media(pointer:coarse){.pad{display:flex}}
